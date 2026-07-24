@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there 👋 I'm Nandini
 
-<!--
-**Nandini8181/Nandini8181** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student
 
-Here are some ideas to get you started:
+💻 Aspiring Data Analyst & Python Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+- Python
+- Pandas
+- Streamlit
+- Plotly
+- SQL (Learning)
+- Power BI (Learning)
+- Git & GitHub
+
+## 📌 Featured Projects
+
+### 🎬 Netflix Dashboard
+
+- 📂 GitHub Repository:
+  https://github.com/Nandini8181/Netflix-Dashboard
+
+- 🌐 Live Demo:
+  https://netflix-dashboard-g7nyyugfpcjobfpfxy2p8j.streamlit.app/
+
+## 📫 Connect with me
+
+- GitHub: https://github.com/Nandini8181## Hi there 👋
