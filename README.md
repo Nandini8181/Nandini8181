@@ -1,41 +1,118 @@
-# Hi there 👋 I'm Nandini
+<h1 align="center">Hi 👋, I'm Nandini</h1>
+
+<h3 align="center">
+Python Developer • Data Analytics Enthusiast • BCA Student
+</h3>
+
+<p align="center">
+I'm passionate about building interactive dashboards, solving real-world problems using data, and continuously learning new technologies.
+</p>
+
+---
+
+# 🚀 About Me
 
 🎓 BCA Student
 
-💻 Aspiring Data Analyst & Python Developer
+🐍 Learning Python & Data Analytics
 
-## 🚀 Skills
+📊 Building Data Analytics Projects
 
-- Python
-- Pandas
-- Streamlit
-- Plotly
-- SQL (Learning)
-- Power BI (Learning)
-- Git & GitHub
+⚡ Exploring Streamlit & Power BI
 
-## 📌 Featured Projects
+🌱 Currently Learning SQL, Machine Learning & Power BI
 
-### 🎬 Netflix Dashboard
+---
 
-- 📂 GitHub Repository:
-  https://github.com/Nandini8181/Netflix-Dashboard
+# 🛠 Tech Stack
 
-- 🌐 Live Demo:
-  https://netflix-dashboard-g7nyyugfpcjobfpfxy2p8j.streamlit.app/
+- 🐍 Python
+- 🐼 Pandas
+- 🔢 NumPy
+- 📈 Matplotlib
+- 📊 Plotly
+- ⚡ Streamlit
+- 🗄 SQL (Learning)
+- 📊 Power BI (Learning)
+- 🔧 Git & GitHub
 
-### 🎓 Student Performance Analytics Dashboard
+---
 
-- 📁 GitHub Repository: https://github.com/Nandini8181/Student-Performance-Analytics
+# 📈 GitHub Stats
 
-- 🌐 Live Demo: https://student-performance-analytics-64ygb45k8xn7wc4lmkrn6v.streamlit.app/
+<p align="center">
 
-### 🏏 IPL Analytics Dashboard
+<img src="https://github-readme-stats.vercel.app/api?username=Nandini8181&show_icons=true&theme=tokyonight" />
 
-- 📁 GitHub Repository: https://github.com/Nandini8181/IPL-Analytics-Dashboard
+<br>
 
-- 🌐 Live Demo: https://ipl-analytics-dashboard-kbwlqhgt4wffqnsgqos8hr.streamlit.app/
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nandini8181&layout=compact&theme=tokyonight" />
 
-## 📫 Connect with me
+</p>
 
-- GitHub: https://github.com/Nandini8181## Hi there 👋
+---
+
+# 🌱 Currently Learning
+
+- SQL
+- Power BI
+- Machine Learning
+- Data Visualization
+
+---
+
+# 📌 Featured Projects
+
+## 🏏 IPL Analytics Dashboard
+
+Interactive IPL Analytics Dashboard built using Python, Pandas, Matplotlib, Plotly and Streamlit.
+
+📁 GitHub Repository
+
+https://github.com/Nandini8181/IPL-Analytics-Dashboard
+
+🌐 Live Demo
+
+https://ipl-analytics-dashboard-kbwlqhgt4wffqnsgqos8hr.streamlit.app/
+
+---
+
+## 🎓 Student Performance Analytics Dashboard
+
+Interactive Student Performance Dashboard built using Python, Pandas, Matplotlib and Streamlit.
+
+📁 GitHub Repository
+
+https://github.com/Nandini8181/Student-Performance-Analytics
+
+🌐 Live Demo
+
+https://student-performance-analytics-64ygb45k8xn7wc4lmkrn6v.streamlit.app/
+
+---
+
+## 📺 Netflix Dashboard
+
+Interactive Netflix Dashboard built using Python, Pandas, Plotly and Streamlit.
+
+📁 GitHub Repository
+
+https://github.com/Nandini8181/Netflix-Dashboard
+
+🌐 Live Demo
+
+https://netflix-dashboard-g7nyyugfpcjobfpfxy2p8j.streamlit.app/
+
+---
+
+# 📫 Connect With Me
+
+💻 GitHub
+
+https://github.com/Nandini8181
+
+📍 Haryana, India
+
+---
+
+⭐ Thanks for visiting my profile!
