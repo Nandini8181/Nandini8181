@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="images/banner.png" width="100%">
+  <img src="images/banner.png" alt="Banner">
 </p>
-
+<br>
 <h1 align="center">Hi 👋, I'm Nandini</h1>
 
 <h3 align="center">
