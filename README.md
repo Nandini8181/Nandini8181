@@ -20,7 +20,7 @@ I'm passionate about building interactive dashboards, solving real-world problem
 
 ⚡ Exploring Streamlit & Power BI
 
-🌱 Currently Learning SQL, Machine Learning & Power BI
+🌱 Currently Learning Machine Learning & Power BI
 
 ---
 
@@ -32,7 +32,7 @@ I'm passionate about building interactive dashboards, solving real-world problem
 - 📈 Matplotlib
 - 📊 Plotly
 - ⚡ Streamlit
-- 🗄 SQL (Learning)
+- 🗄 SQL 
 - 📊 Power BI (Learning)
 - 🔧 Git & GitHub
 
@@ -54,7 +54,6 @@ I'm passionate about building interactive dashboards, solving real-world problem
 
 # 🌱 Currently Learning
 
-- SQL
 - Power BI
 - Machine Learning
 - Data Visualization
@@ -110,6 +109,14 @@ https://netflix-dashboard-g7nyyugfpcjobfpfxy2p8j.streamlit.app/
 💻 GitHub
 
 https://github.com/Nandini8181
+
+📧 Email
+
+nandinisokhal0506@gmail.com
+
+💼 LinkedIn
+
+https://www.linkedin.com/in/nandini-sokhal-a0a627331/
 
 📍 Haryana, India
 
